@@ -1,0 +1,17 @@
+# Собранные бинарники и релизы
+*.exe
+*.pdb
+*.zip
+bin/
+dist/
+obj/
+renders/
+
+# Локальные макеты и временные файлы
+design/
+*.log
+*.tmp
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
